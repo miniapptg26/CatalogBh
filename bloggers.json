@@ -104,19 +104,6 @@
     "emoji": "💰"
   },
   {
-    "id": 10,
-    "name": "@TMB_VAPE",
-    "displayName": "TMB VapeCom",
-    "niche": "Продавец",
-    "platform": "telegram",
-    "subscribers": 77,
-    "verified": true,
-    "description": "Продажа готового товара",
-    "url": "https://t.me/TMB_vape_68",
-    "image": "https://github.com/user-attachments/assets/3c253a46-30d9-4b55-b42e-e04be472f999",
-    "emoji": "👨‍💼"
-  },
-  {
     "id": 11,
     "name": "@Marlboro_rus68",
     "displayName": "MarlboroShop",

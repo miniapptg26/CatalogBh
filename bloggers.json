@@ -1,44 +1,5 @@
 [
   {
-    "id": 2,
-    "name": "@NRom4ik",
-    "displayName": "КОНДЕНСАТ STORE",
-    "niche": "Продавец",
-    "platform": "telegram",
-    "subscribers": 70,
-    "verified": true,
-    "description": "Продажа готового товара",
-    "url": "https://t.me/+0IZu7W1TXRMwNDYy",
-    "image": "",
-    "emoji": "👨‍💼"
-  },
-  {
-    "id": 3,
-    "name": "@Avenu_68",
-    "displayName": "Vape_Avenu68",
-    "niche": "Продавец",
-    "platform": "telegram",
-    "subscribers": 220,
-    "verified": true,
-    "description": "Продажа готового товара",
-    "url": "https://t.me/vape_avenu68",
-    "image": "",
-    "emoji": "👨‍💼"
-  },
-  {
-    "id": 4,
-    "name": "@Manclarezz",
-    "displayName": "Alpha Store",
-    "niche": "Продавец",
-    "platform": "telegram",
-    "subscribers": 120,
-    "verified": true,
-    "description": "Продажа готового товара",
-    "url": "https://t.me/alpha_shop68",
-    "image": "",
-    "emoji": "👨‍💼"
-  },
-  {
     "id": 5,
     "name": "@LubinDimka",
     "displayName": "Lubin Store",
@@ -48,32 +9,6 @@
     "verified": true,
     "description": "Продажа готового товара",
     "url": "http://t.me/LubinStore068",
-    "image": "",
-    "emoji": "👨‍💼"
-  },
-  {
-    "id": 6,
-    "name": "@Simvolika68",
-    "displayName": "TMB Vape",
-    "niche": "Продавец",
-    "platform": "telegram",
-    "subscribers": 1000,
-    "verified": true,
-    "description": "Продажа готового товара",
-    "url": "https://t.me/vape_tmb1",
-    "image": "",
-    "emoji": "👨‍💼"
-  },
-  {
-    "id": 7,
-    "name": "@Monshottmb",
-    "displayName": "Volkmon Shop",
-    "niche": "Продавец",
-    "platform": "telegram",
-    "subscribers": 445,
-    "verified": true,
-    "description": "Продажа готового товара",
-    "url": "https://t.me/VolkmonShop",
     "image": "",
     "emoji": "👨‍💼"
   },
@@ -90,56 +25,18 @@
     "image": "",
     "emoji": "🚚"
   },
-  {
-    "id": 8,
-    "name": "@KostrovMoney",
-    "displayName": "Скупщик",
-    "niche": "Продавец",
-    "platform": "telegram",
-    "subscribers": 200,
-    "verified": true,
-    "description": "Скупка ваших устройств",
-    "url": "https://t.me/KostrovMoney",
-    "image": "",
-    "emoji": "💰"
-  },
+
   {
     "id": 11,
-    "name": "@Marlboro_rus68",
-    "displayName": "MarlboroShop",
+    "name": "Dve Sishki",
+    "displayName": "DveSishki",
     "niche": "Продавец",
     "platform": "telegram",
-    "subscribers": 1500,
+    "subscribers": 0,
     "verified": true,
     "description": "Продажа готового товара",
-    "url": "https://t.me/marlboroshoptmb",
+    "url": "https://t.me/dve_sishki",
     "image": "https://github.com/user-attachments/assets/fc8a1ff5-d7bd-4699-b637-44e549140dd8",
-    "emoji": "👨‍💼"
-  },
-  {
-    "id": 12,
-    "name": "@polik20i",
-    "displayName": "Noname Shop",
-    "niche": "Продавец",
-    "platform": "telegram",
-    "subscribers": 45,
-    "verified": true,
-    "description": "Продажа готового товара",
-    "url": "https://t.me/+SsmQdP5ceog2NjIy",
-    "image": "https://github.com/user-attachments/assets/fa2bcfb4-2111-485d-a79f-4fd4cb1d9297",
-    "emoji": "👨‍💼"
-  },
-  {
-    "id": 13,
-    "name": "@esafyanosov",
-    "displayName": "Aura Vape",
-    "niche": "Продавец",
-    "platform": "telegram",
-    "subscribers": 66,
-    "verified": true,
-    "description": "Продажа готового товара",
-    "url": "https://t.me/aurashop68",
-    "image": "https://github.com/user-attachments/assets/15fe70ee-ae71-41f9-8167-3601a4a15287",
     "emoji": "👨‍💼"
   }
 ]

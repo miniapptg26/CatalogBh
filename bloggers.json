@@ -25,7 +25,6 @@
     "image": "",
     "emoji": "🚚"
   },
-
   {
     "id": 11,
     "name": "Dve Sishki",
@@ -38,5 +37,18 @@
     "url": "https://t.me/dve_sishki",
     "image": "https://github.com/user-attachments/assets/f36b8208-20d4-4703-99b9-85cbaf3007ff",
     "emoji": "👨‍💼"
+  }
+  {
+    "id": 12,
+    "name": "Пустой слот",
+    "displayName": "Пустой слот",
+    "niche": "Пустой слот",
+    "platform": "telegram",
+    "subscribers": 0,
+    "verified": true,
+    "description": "Занять слот пишите: @g179p",
+    "url": "https://t.me/g179p",
+    "image": "",
+    "emoji": "🥷"
   }
 ]

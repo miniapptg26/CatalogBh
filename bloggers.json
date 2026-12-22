@@ -39,6 +39,19 @@
     "emoji": "👨‍💼"
   },
   {
+    "id": 1,
+    "name": "@aurashop68",
+    "displayName": "Aura VAPE",
+    "niche": "Продавец",
+    "platform": "telegram",
+    "subscribers": 140,
+    "verified": true,
+    "description": "Продажа готового товара",
+    "url": "http://t.me/aurashop68",
+    "image": "https://github.com/user-attachments/assets/15fe70ee-ae71-41f9-8167-3601a4a15287",
+    "emoji": "👨‍💼"
+  },
+  {
     "id": 12,
     "name": "Пустой слот",
     "displayName": "Пустой слот",

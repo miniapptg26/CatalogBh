@@ -52,6 +52,19 @@
     "emoji": "👨‍💼"
   },
   {
+    "id": 2,
+    "name": "@NoNameShop",
+    "displayName": "NoNameShop",
+    "niche": "Продавец",
+    "platform": "telegram",
+    "subscribers": 100,
+    "verified": true,
+    "description": "Продажа готового товара",
+    "url": "http://t.me/+SsmQdP5ceog2Njly",
+    "image": "https://github.com/user-attachments/assets/fa2bcfb4-2111-485d-a79f-4fd4cb1d9297",
+    "emoji": "👨‍💼"
+  },
+  {
     "id": 12,
     "name": "Пустой слот",
     "displayName": "Пустой слот",
